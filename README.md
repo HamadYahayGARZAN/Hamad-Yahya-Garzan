@@ -4,6 +4,9 @@
   <h3>Operations Leader | Cybersecurity & AI Security Enthusiast | Network Fundamentals</h3>
   
   <p>
+    <a href="https://www.credly.com/users/hamad-garzan.150cf523/badges" target="_blank">
+      <img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly Badges"/>
+    </a>
     <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
       <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
     </a>
@@ -23,7 +26,9 @@
 
 ---
 
-### 🏆 Certifications & Credentials
+### 🏆 Certifications & Digital Badges
+> 🔗 **[View All Verified Badges on Credly](https://www.credly.com/users/hamad-garzan.150cf523/badges)**
+
 - *IIAS Certificate in AI Security Fundamentals* — International Initiative for Augmented Security (2026)
 - *Vulnerability Management* — IBM SkillsBuild (2026)
 - *System and Network Security* — IBM SkillsBuild (2026)
