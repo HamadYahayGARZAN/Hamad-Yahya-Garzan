@@ -36,6 +36,8 @@
 ---
 
 ### 🛠️ Skills & Tools
+> 🔗 **[View Verified Skills & Badges on Credly](https://www.credly.com/users/hamad-garzan.150cf523/badges)**
+
 <p align="left">
   <img src="https://img.shields.io/badge/Networking-IPv4%2FIPv6%20%7C%20DHCP%20%7C%20Routing-blue?style=flat-square" />
   <img src="https://img.shields.io/badge/Security-Vulnerability%20Management-red?style=flat-square" />
